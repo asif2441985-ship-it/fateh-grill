@@ -1,0 +1,8 @@
+{
+  "name": "Fateh Grill",
+  "description": "Premium sizzling flame-grilled meat, artisanal charcoal-grilled burgers, loyalty rewards, and AI-curated custom chef suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
